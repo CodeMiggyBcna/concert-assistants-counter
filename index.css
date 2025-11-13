@@ -1,0 +1,52 @@
+#div-counter{
+    background-color: whitesmoke;
+    max-width: 80%;
+    margin: 0 auto;
+    border: 1px solid black;
+    border-radius: 10px;
+    
+    
+}
+
+body {
+    background-image: url("daft-punk-matsumoto.png");
+    background-size: cover;
+    font-weight: bold;
+    font-family: Helvetica, sans-serif, Arial;
+    text-align: center;
+    
+}
+
+h1 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 50px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: cyan;
+    font-weight: bold;
+}
+
+button {
+    border: 1px solid black ;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: white;
+    font-weight: bold;
+    width: 200px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+}
+
+#increment-btn {
+    background: blueviolet;
+}
+
+#save-btn {
+    background: green;
+}
+
